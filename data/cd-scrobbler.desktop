@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=CD Scrobbler
+GenericName=CD Player
+Comment=Play audio CDs and scrobble them to Last.fm and ListenBrainz
+Exec=cd-scrobbler
+Icon=media-optical-audio
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+MimeType=x-content/audio-cdda;
+Keywords=cd;audio;player;scrobble;lastfm;listenbrainz;
+StartupWMClass=cd-scrobbler

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cd-scrobbler"
+version = "0.1.0"
+description = "Play audio CDs and scrobble them to Last.fm and ListenBrainz"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.6",
+    "requests>=2.31",
+    "keyring>=25.0",
+    "SecretStorage>=3.3",
+    "discid>=1.2",
+    # PyGObject (GStreamer bindings) is taken from the system packages;
+    # see README.md.
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pip-audit>=2.7"]
+
+[project.scripts]
+cd-scrobbler = "cd_scrobbler.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

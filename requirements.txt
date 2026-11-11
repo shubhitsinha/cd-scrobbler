@@ -1,0 +1,7 @@
+# Direct runtime dependencies, pinned. Update deliberately and audit with
+# `pip-audit -r requirements.txt` before bumping.
+PySide6-Essentials==6.12.0
+requests==2.34.2
+keyring==25.7.0
+SecretStorage==3.5.0
+discid==1.4.2
