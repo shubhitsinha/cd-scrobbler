@@ -36,12 +36,17 @@ A desktop audio CD player for Linux that scrobbles what you play to
   (failed, rejected, or played while *Scrobble* was off) has a **Submit**
   button that sends it with its original play time.
 
-## About this project
+## Authors
 
-Built with AI assistance: the code was written by Claude (Anthropic's AI
-model, via Claude Code), directed, reviewed and tested by the project owner,
-who made the design decisions. Commits made with AI assistance say so with a
-`Co-Authored-By: Claude` line.
+CD Scrobbler is co-authored by **shubhitsinha** and **Claude**, Anthropic's
+AI model, working through Claude Code.
+
+* **shubhitsinha** came up with the project, made the design and behaviour
+  decisions, and reviewed and tested the app on real hardware.
+* **Claude** wrote the code, tests and documentation under that direction.
+
+Every commit Claude helped with ends with a `Co-Authored-By: Claude` line,
+so the history shows who contributed what. See also [AUTHORS](AUTHORS).
 
 ## Install
 

@@ -1,0 +1,9 @@
+CD Scrobbler authors
+
+shubhitsinha
+    Project owner. Concept, requirements, design and behaviour decisions,
+    review, and testing on real hardware.
+
+Claude (Anthropic AI model, via Claude Code) <noreply@anthropic.com>
+    Co-author. Wrote the code, tests and documentation under the project
+    owner's direction.
